@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Generated outputs
+output_pages/
+output_pdfs/
+*.pdf
+
+# Heavy intermediate glyph/template extraction debug dumps
+grid_sheet.png
+warped_sheet.png
+warped_*.png
+segmentation_debug.png
+sheet_rotated.jpg
+qa_compare/
+qa_*.png
+capture_template/qa/
+capture_template/template_p*.png
+
+# Isolated public-repo sync staging clone
+.public_sync_repo/
+
+# OS
+.DS_Store
+Thumbs.db
